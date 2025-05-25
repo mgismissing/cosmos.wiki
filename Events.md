@@ -1,0 +1,5 @@
+MakeCode Arcade's way of handling events is calling a class-dependent `onEvent` function that links that event to a new function. The main problem with this approach is that if adding another event handler is required, the `onEvent` function has to be called again and the entire event handler list redefined. This does not scale well for very large projects and it will very likely start to get impractical once we want to add a lot of handlers for one single event.
+
+The solution is simple: define a custom event listener class that holds an expandable list of event handlers and bind **that** to the `onEvent` function. When we want to add a new event handler, we simply add it to that list and remove it when it's not needed anymore.
+
+One of the main advantages of this method is that it's now possible to create custom classes that add their own custom event listeners.
