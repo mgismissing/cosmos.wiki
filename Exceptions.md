@@ -20,7 +20,7 @@ class CustomException extends Exception {
 new CustomException("foo bar").raise()
 ```
 
-The helper global function `raise` is also present:
+The general function `raise` is also present:
 ```ts
 raise(new Exception("CustomException", "A custom exception occurred: foo bar!", 404))
 ```
