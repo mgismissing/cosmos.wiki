@@ -30,4 +30,4 @@ Enable debug features to read important system operations like resource allocati
 
 ## Palette management
 
-Define infinite 3-color palettes and use up to 5 at the same time to draw anything, or switch back to the default 16-color palette if the full range of colors is required.
+Define infinite 3-color palettes and use up to 5 at the same time, or switch back to the default 16-color palette if the full range of colors is required.
