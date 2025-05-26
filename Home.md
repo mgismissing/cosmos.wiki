@@ -6,7 +6,7 @@ Cosmos (**C**omplete **O**perative **S**ystem **M**odification and **O**ptimizat
 
 ## System overlays
 
-Some default functions and classes are overwritten to optimize and extend them. These additional options are always optional, making compatible any other extension that relies on them.
+Some default functions and classes are overwritten to optimize and extend them. These additional options are always optional, maintaining compatibility with any other extension that relies on them.
 
 ## More tools
 
