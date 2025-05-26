@@ -43,8 +43,5 @@ let myWindow2_id: number = system.screen.add_window(myWindow2)
 The following section is also required if you didn't use `system.screen`:
 
 ```ts
-forever(() => {
-    myScreen.render(system.img)
-    system.cursor.render(system.img)
-})
+system.foreverEventListener.set_handler_at(new EventHandler(() => { myScreen.render(system.img) }), system.screenRenderer_id)
 ```
