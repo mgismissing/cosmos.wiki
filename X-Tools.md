@@ -2,7 +2,15 @@ X Tools are extensions of already existing vanilla classes.
 
 # `imageX`
 
-The `imageX` extension adds one single generic function: `fillCheckerRect`. This function works like the vanilla `image.fillRect` but the specified color will be drawn with a checkerboard pattern.
+The `imageX` extension adds generic functions that extend the vanilla `image` library:
+
+| name               | description                                          |
+|--------------------|------------------------------------------------------|
+| `drawCheckerLineH` | Draws a horizontal line with a checkerboard pattern  |
+| `drawCheckerLineV` | Draws a vertical line with a checkerboard pattern    |
+| `drawCheckerLineV` | Draws a vertical line with a checkerboard pattern    |
+| `drawCheckerRect`  | Draws a rectangle with a checkerboard pattern        |
+| `fillCheckerRect`  | Draws a filled rectangle with a checkerboard pattern |
 
 ## Fonts
 
