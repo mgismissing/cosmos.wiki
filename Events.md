@@ -19,8 +19,8 @@ Next, we will need to register one `EventHandler` for each function to the `Even
 
 ```ts
 let myFuncAEventHandler: ControllerEventHandler = new ControllerEventHandler(controller.A, ControllerButtonEvent.Pressed, () => { myFuncA() })
-controllerEventListener.add_handler(myFuncAEventHandler)
 let myFuncBEventHandler: ControllerEventHandler = new ControllerEventHandler(controller.A, ControllerButtonEvent.Pressed, () => { myFuncB() })
+controllerEventListener.add_handler(myFuncAEventHandler)
 controllerEventListener.add_handler(myFuncBEventHandler)
 ```
 
