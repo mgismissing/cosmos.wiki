@@ -1,6 +1,6 @@
 # What is Cosmos?
 
-Cosmos (**C**omplete **O**perative **S**ystem **M**odification and **O**ptimization **S**uite) is an API that completely reworks MakeCode Arcade's vanilla experience with system overlays, more tools, access to serial protocols, window management, custom error reporting, debug features and much more.
+Cosmos is an API that completely reworks MakeCode Arcade's vanilla experience with system overlays, more tools, access to serial protocols, window management, custom error reporting, debug features and much more.
 
 # What does it add?
 
