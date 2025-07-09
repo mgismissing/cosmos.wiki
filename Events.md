@@ -18,8 +18,10 @@ controller.anyButton.onEvent(ControllerButtonEvent.Pressed, () => { controllerEv
 Next, we will need to register one `EventHandler` for each function to the `EventListener` object and save their IDs in case we want to later remove them:
 
 ```ts
-let myFuncAEventHandler_id: number = controllerEventListener.add_handler(new ControllerEventHandler(controller.A, ControllerButtonEvent.Pressed, () => { myFuncA() }))
-let myFuncBEventHandler_id: number = controllerEventListener.add_handler(new ControllerEventHandler(controller.A, ControllerButtonEvent.Pressed, () => { myFuncB() }))
+let myFuncAEventHandler: ControllerEventHandler = new ControllerEventHandler(controller.A, ControllerButtonEvent.Pressed, () => { myFuncA() })
+controllerEventListener.add_handler(myFuncAEventHandler)
+let myFuncBEventHandler: ControllerEventHandler = new ControllerEventHandler(controller.A, ControllerButtonEvent.Pressed, () => { myFuncB() })
+controllerEventListener.add_handler(myFuncBEventHandler)
 ```
 
 In this case the `ControllerEventHandler` is what suited our needs better because it supports filtering by which button has been pressed and in what way (pressed or released) before running our functions. If you can't find the `EventHandler` class you need, define a new one:
