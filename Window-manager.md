@@ -32,12 +32,12 @@ let myLabel: WLabel = new WLabel(system.palette, 0, 0, "Hello, World!\nNewlines 
 Finally, the widgets will be bound to the windows and the windows to the screen:
 
 ```ts
-let myLabel_id: number = myWindow2.add_widget(myLabel)
+myWindow2.add_widget(myLabel)
 ```
 
 ```ts
-let myWindow1_id: number = system.screen.add_window(myWindow1)
-let myWindow2_id: number = system.screen.add_window(myWindow2)
+system.screen.add_window(myWindow1)
+system.screen.add_window(myWindow2)
 ```
 
 The following section is also required if you didn't use `system.screen`:
