@@ -1,4 +1,4 @@
-Why should perfectly functioning hardware that costs (at least) 20USD be limited to running games?
+Why should perfectly functioning hardware that costs 50$ be limited to running games?
 
 The Cosmos window manager provides a way to develop general purpose software on Arcade devices, turning a game console into a pocket computer.
 
