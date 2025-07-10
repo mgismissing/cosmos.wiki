@@ -49,3 +49,11 @@ Cosmos includes some pre-made fonts in the `imageX.font` namespace:
 | Name      | Style       |
 |-----------|-------------|
 | `SYS_4x8` | Sharp edges |
+
+# `stringX`
+
+The `stringX` extension adds generic string utilities that extend the vanilla `string` library:
+
+| name               | description                                          |
+|--------------------|------------------------------------------------------|
+| `repeat`           | Repeats the string `s` for `n` times                 |
