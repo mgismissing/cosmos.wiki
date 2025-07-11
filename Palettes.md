@@ -35,5 +35,7 @@ To create (and load) a custom palette:
 ```ts
 let myTheme: number[] = [0x007f00, 0x00ff00, 0x7fff7f]
 let myPalette: Palette = new Palette(myTheme)
-myPalette.load(1) // under normal conditions, slot 0 will be taken by the system palette, leaving us with slots 1, 2 and 3.
+myPalette.load(1)
+// under normal conditions, slot 0 will be taken by the system palette,
+// leaving us with slots 1, 2 and 3.
 ```
